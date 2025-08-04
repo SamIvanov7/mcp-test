@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "21stdev": {
+      "command": "npx",
+      "args": ["-y", "@21st-dev/magic"],
+      "env": {}
+    },
+    "chakra-ui": {
+      "command": "npx",
+      "args": ["-y", "@chakra-ui/react-mcp"]
+    }
+  }
+}
